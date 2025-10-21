@@ -1,0 +1,36 @@
+[project]
+name = "korean-stock-screening"
+version = "0.1.0"
+description = "한국 주식 스크리닝 시스템 - 기술적 분석 및 Perplexity AI 연동"
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [
+    { name = "Claude Code", email = "noreply@anthropic.com" }
+]
+dependencies = [
+    "pykrx>=1.0.46",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+    "openai>=1.12.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "black>=24.0.0",
+    "ruff>=0.3.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.black]
+line-length = 100
+target-version = ["py313"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
